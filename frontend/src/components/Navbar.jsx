@@ -10,10 +10,10 @@ export default function Navbar() {
         </Link>
 
         <div className="nav-links">
-          <a href="#new">New</a>
-          <a href="#bestsellers">Bestsellers</a>
-          <a href="#collections">Collections</a>
-          <Link className="cta" to="/">Explore Now</Link>
+          <Link to="/new">New</Link>
+          <Link to="/bestsellers">Bestsellers</Link>
+          <Link to="/collections">Collections</Link>
+          <Link className="cta" to="/explore">Explore Now</Link>
         </div>
       </div>
     </nav>

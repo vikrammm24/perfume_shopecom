@@ -4,10 +4,16 @@ import Review from '../models/Review.js';
 
 const router = express.Router();
 
-// Get all products
+// Get all products with optional filters: ?type=new|bestsellers & ?collection=Name
 router.get('/', async (req, res) => {
   try {
-    const products = await Product.find().sort({ createdAt: -1 });
+    const { type, collection } = req.query;
+    const filter = {};
+    if (type === 'new') filter.isNew = true;
+    if (type === 'bestsellers') filter.isBestseller = true;
+    if (collection) filter.collection = collection;
+
+    const products = await Product.find(filter).sort({ createdAt: -1 });
     res.json(products);
   } catch (e) {
     res.status(500).json({ error: 'Failed to fetch products' });

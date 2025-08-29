@@ -6,6 +6,10 @@ const ProductSchema = new mongoose.Schema({
   price: { type: Number, required: true },
   images: [{ type: String, required: true }],
   sizes: [{ type: String, default: [] }],
+  // New metadata fields for filtering and organization
+  isNew: { type: Boolean, default: false },
+  isBestseller: { type: Boolean, default: false },
+  collection: { type: String, default: '' },
   createdAt: { type: Date, default: Date.now }
 });
 

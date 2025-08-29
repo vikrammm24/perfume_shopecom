@@ -13,55 +13,99 @@ const sampleProducts = [
     description: 'A fresh aquatic fragrance with notes of sea breeze, bergamot, and cedarwood. Perfect for daytime wear.',
     price: 79.99,
     images: [
-      'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?q=80&w=1280&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1611930021850-223b33009401?q=80&w=1280&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1612815154858-60aa4c8aeeaa?q=80&w=1280&auto=format&fit=crop'
+      '/perfumeimages/azure.jpg'
     ],
-    sizes: ['30ml', '50ml', '100ml']
+    sizes: ['30ml', '50ml', '100ml'],
+    isNew: true,
+    collection: 'Aquatic'
   },
   {
     name: 'Velvet Noir',
     description: 'A warm and sensual scent with black vanilla, amber, and sandalwood. Ideal for evenings.',
     price: 99.00,
     images: [
-      'https://images.unsplash.com/photo-1615420127215-9a5c0e67d3d9?q=80&w=1280&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1563170351-be82bc888aa4?q=80&w=1280&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1541643600914-78b084683601?q=80&w=1280&auto=format&fit=crop'
+      '/perfumeimages/velvet.jpg'
     ],
-    sizes: ['50ml', '75ml', '100ml']
+    sizes: ['50ml', '75ml', '100ml'],
+    isBestseller: true,
+    collection: 'Oriental'
   },
   {
     name: 'Citrus Bloom',
     description: 'A zesty bouquet of lemon, neroli, and jasmine with a bright, uplifting finish.',
     price: 65.50,
     images: [
-      'https://images.unsplash.com/photo-1618044733300-9472054094f1?q=80&w=1280&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1520975916090-3105956dac38?q=80&w=1280&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1571781923300-2c0c9d4b8f9e?q=80&w=1280&auto=format&fit=crop'
+      '/perfumeimages/citrusbloom.jpeg',
+      '/perfumeimages/citrus.jpeg'
     ],
-    sizes: ['30ml', '50ml']
+    sizes: ['30ml', '50ml'],
+    isNew: true,
+    collection: 'Citrus'
   },
   {
     name: 'Rose Éclat',
     description: 'A modern rose enhanced with pink pepper, peony, and musk, striking a balance between fresh and romantic.',
     price: 88.25,
     images: [
-      'https://images.unsplash.com/photo-1520975922523-60e8c1a1df3d?q=80&w=1280&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1519689680058-324335c77eba?q=80&w=1280&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1605979259445-1602043614d1?q=80&w=1280&auto=format&fit=crop'
+      '/perfumeimages/roseeclat.jpeg'
     ],
-    sizes: ['30ml', '50ml', '100ml']
+    sizes: ['30ml', '50ml', '100ml'],
+    collection: 'Floral'
   },
   {
     name: 'Cedar Trail',
     description: 'Earthy and grounded with cedar, vetiver, and smoky incense. A unisex classic with character.',
     price: 110.00,
     images: [
-      'https://images.unsplash.com/photo-1585386959984-a4155223168f?q=80&w=1280&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1523292562811-8fa7962a78c8?q=80&w=1280&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1280&auto=format&fit=crop'
+      '/perfumeimages/cedartrail.jpeg'
     ],
-    sizes: ['50ml', '100ml']
+    sizes: ['50ml', '100ml'],
+    isBestseller: true,
+    collection: 'Woody'
+  },
+  // Additional products
+  {
+    name: 'Amber Dusk',
+    description: 'Resinous amber wrapped in benzoin and tonka bean with a cozy dry-down.',
+    price: 120.00,
+    images: [
+      '/perfumeimages/amberdusk.jpeg'
+    ],
+    sizes: ['50ml', '100ml'],
+    isBestseller: true,
+    collection: 'Amber'
+  },
+  {
+    name: 'Green Whisper',
+    description: 'A leafy green accord with fig, galbanum, and vetiver for a crisp clean aura.',
+    price: 72.00,
+    images: [
+      '/perfumeimages/greewhisper.jpeg'
+    ],
+    sizes: ['30ml', '50ml'],
+    isNew: true,
+    collection: 'Green'
+  },
+  {
+    name: 'Midnight Oud',
+    description: 'Deep oud layered with rose and saffron—luxurious and powerful.',
+    price: 185.00,
+    images: [
+      '/perfumeimages/midnight.jpeg'
+    ],
+    sizes: ['50ml', '75ml'],
+    isBestseller: true,
+    collection: 'Oriental'
+  },
+  {
+    name: 'Lavender Sky',
+    description: 'A soothing lavender with iris and soft musk for serenity any time of day.',
+    price: 58.00,
+    images: [
+      '/perfumeimages/lavedarsky.jpeg'
+    ],
+    sizes: ['30ml', '50ml', '100ml'],
+    collection: 'Aromatic'
   }
 ];
 
